@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141081385110",
+    "project_id": "ebn-miftah-store-9bfa9",
+    "storage_bucket": "ebn-miftah-store-9bfa9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141081385110:android:d0f49c2a6e22ece370cab7",
+        "android_client_info": {
+          "package_name": "com.example.ebn_miftah_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARgcCEwCVGtLoNgLppZvsoktt3uOXubls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
