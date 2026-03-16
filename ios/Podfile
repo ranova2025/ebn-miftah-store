@@ -1,11 +1,16 @@
 platform :ios, '13.0'
 
-require_relative '../.flutter-plugins-dependencies'
+def flutter_install_all_ios_pods(ios_application_path = nil)
+  root_path = File.expand_path('..', File.dirname(__FILE__))
+  plugins_file = File.join(root_path, '.flutter-plugins-dependencies')
+  if File.exist?(plugins_file)
+    require plugins_file
+  end
+end
 
 target 'Runner' do
   use_frameworks!
   use_modular_headers!
-
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
 end
 
