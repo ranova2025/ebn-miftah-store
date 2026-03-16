@@ -1,4 +1,5 @@
 platform :ios, '13.0'
+
 require_relative '../.flutter-plugins-dependencies'
 
 target 'Runner' do
@@ -12,7 +13,6 @@ post_install do |installer|
   installer.pods_project.targets.each do |target|
     flutter_additional_ios_build_settings(target)
     target.build_configurations.each do |config|
-      # هذا السطر يضمن أن جميع المكتبات ستعمل على إصدار 13
       config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
     end
   end
